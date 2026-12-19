@@ -1,15 +1,9 @@
-import { useState } from 'react'
-import './App.css'
+import React from 'react'
 
-function App() {
-  const [count, setCount] = useState(0)
-
+const Main = () => {
   return (
-    <>
-
-<h1>Hello Dosto</h1>
-    </>
+    <div>Main</div>
   )
 }
 
-export default App
+export default Main
